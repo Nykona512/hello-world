@@ -2,7 +2,7 @@ package org.example;
 
 import java.util.Scanner;
 
-public class Secondary {
+public class Avg_grades {
     public static void main(String[] args) {
 
         Scanner reader = new Scanner(System.in);
